@@ -3,6 +3,10 @@
 A Foundry VTT module by CircusGM that adds a pending damage window and duplicate
 application protection to PF2e Toolbelt's Target Helper to help players and GMs track and apply damage better.
 
+<p align="center">
+  <img src="docs/pending-damage.png" alt="Pending Damage window in Foundry VTT">
+</p>
+
 ## Requirements
 
 - Foundry VTT **14.361–15**.
